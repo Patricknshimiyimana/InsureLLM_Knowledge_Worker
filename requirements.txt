@@ -1,0 +1,10 @@
+gradio
+openai
+chromadb
+litellm
+pydantic
+python-dotenv
+pandas
+tenacity
+tqdm
+sentence-transformers

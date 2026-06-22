@@ -1,0 +1,16 @@
+[project]
+name = "insurellm-knowledge-worker"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "gradio>=5.47.2,<6.0",
+    "chromadb>=1.1.0",
+    "litellm>=1.77.5",
+    "openai>=1.109.1",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.1.1",
+    "pandas>=2.0.0",
+    "tenacity>=8.0.0",
+    "tqdm>=4.67.1",
+    "sentence-transformers>=5.1.1",
+]
